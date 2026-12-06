@@ -1,11 +1,11 @@
 github.com/HimbeerserverDE/mt v0.0.0-20261108004114-497bd8f81691 h1:yZdrlZxtNVgBjszeGpV+VOYC7hPBmBMVSvytOxsaH+s=
 github.com/HimbeerserverDE/mt v0.0.0-20261108004114-497bd8f81691/go.mod h1:XBuQTTN4Z8qkj+NrPGT5Iwq+4rriH6wu+iI5xuJJRRw=
-github.com/HimbeerserverDE/mt-multiserver-proxy v0.0.0-20261108005052-f7eb285df77b h1:CwDODo9SsTmRp7RTnPY3EVtT2i4KvleZtlWTScuAyyU=
-github.com/HimbeerserverDE/mt-multiserver-proxy v0.0.0-20261108005052-f7eb285df77b/go.mod h1:M0QAxL0VDoGjXEb4swpkba7zPF3VN5DCiiHloX6Pai4=
+github.com/HimbeerserverDE/mt-multiserver-proxy v0.0.0-20261206155020-b609775ae929 h1:O6gsqbX964BVnEz6TGYgHS1V+mkdIoDAteabtaiX/lo=
+github.com/HimbeerserverDE/mt-multiserver-proxy v0.0.0-20261206155020-b609775ae929/go.mod h1:M0QAxL0VDoGjXEb4swpkba7zPF3VN5DCiiHloX6Pai4=
 github.com/HimbeerserverDE/srp v0.0.0 h1:Iy2GIF7DJphXXO9NjncLEBO6VsZd8Yhrlxl/qTr09eE=
 github.com/HimbeerserverDE/srp v0.0.0/go.mod h1:pxNH8S2nh4n2DWE0ToX5GnnDr/uEAuaAhJsCpkDLIWw=
-github.com/klauspost/compress v1.20.3 h1:zWNoFqq/lSuYQRim3dUXlXeA0IqwuZGicdG5ZTfY5j4=
-github.com/klauspost/compress v1.20.3/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/klauspost/compress v1.20.5 h1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=
+github.com/klauspost/compress v1.20.5/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/lib/pq v1.12.3 h1:tTWxr2YLKwIvK90ZXEw8GP7UFHtcbTtty8zsI+YjrfQ=
 github.com/lib/pq v1.12.3/go.mod h1:/p+8NSbOcwzAEI7wiMXFlgydTwcgTr3OSKMsD2BitpA=
 github.com/mattn/go-sqlite3 v1.14.53 h1:mnTM0owzUMrKuLo+0w51NUiB0ir2Fo7kFXlPt/l3BGs=
