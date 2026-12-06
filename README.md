@@ -1,6 +1,9 @@
 # mt-multiserver-chatcommands
 mt-multiserver-chatcommands provides a useful chat command interface for mt-multiserver-proxy.
 
+Contributions must follow the guidelines in CONTRIBUTING. Most
+notably, submitted code must not be computer-generated.
+
 ## Commands
 
 > `shutdown`
